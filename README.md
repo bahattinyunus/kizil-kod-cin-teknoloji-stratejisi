@@ -169,3 +169,7 @@ Tek bir amacı vardır: **Stratejik Gerçekliği anlamak.** Düşmanlaştırmada
 ### ⭐ Destek ve Katkı
 
 Eğer bu çalışma dünyayı okuma şeklinize yeni bir perspektif kazandırdıysa, sağ üst köşeden bir **Star (⭐)** bırakarak destekleyebilirsiniz. Katkı ve araştırma notu eklemek için Pull Request göndermekten çekinmeyin!
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
